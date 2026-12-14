@@ -12,4 +12,4 @@ gem 'rspec'
 
 gem 'simplecov', require: false
 
-gem 'rubocop-config', github: 'jgraichen/rubocop-config', ref: '5577334dbc0290a05f0280e21119c695c12349b4', require: false
+gem 'rubocop-config', github: 'jgraichen/rubocop-config', ref: '082e1396bb03ad1df564c3bfec512b6a5be709f0', require: false
